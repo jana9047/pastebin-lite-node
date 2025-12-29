@@ -1,0 +1,23 @@
+{
+  "name": "pastebin-lite-node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@vercel/kv": "^3.0.0",
+    "body-parser": "^2.2.1",
+    "ejs": "^3.1.10",
+    "escape-html": "^1.0.3",
+    "express": "^5.2.1",
+    "nanoid": "^3.3.11"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
